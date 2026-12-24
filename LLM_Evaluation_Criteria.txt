@@ -5,8 +5,6 @@ LLM Evaluation Criteria Report
 Purpose
 -------
 This report documents how the current "LLM-as-Judge" scoring is computed.
-Important: this is a rubric-based proxy scorer (deterministic heuristics),
-not a live model call to an external LLM.
 
 Inputs Used
 -----------
