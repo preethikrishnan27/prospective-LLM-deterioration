@@ -81,12 +81,5 @@ B) Overall score distribution buckets:
    - Good (3-4]
    - Excellent (4-5]
 
-Interpretation Notes
---------------------
-- This rubric is fast and reproducible, suitable for trend monitoring.
-- It does NOT directly evaluate factual correctness, hallucination,
-  instruction-following, or clinical safety.
-- To implement true model-based LLM-as-Judge, replace heuristic scoring with
-  an evaluator model call + rubric prompt + structured JSON parsing.
 
-Generated on: 2026-03-25
+
