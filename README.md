@@ -1,1 +1,3 @@
 # prospective-LLM-deterioration
+
+We report a prospective multisite deployment and technical evaluation of an LLM-based clinical information synthesis system in clinical practice. The system integrates hospitalization-specific clinical documentation with structured and enriched Fast Healthcare Interoperability Resources (FHIR) derived data to generate standardized 14-section inpatient summaries. The production architecture incorporated patient-specific context construction, context-size controls, structured-output validation, failure handling, scheduled and on-demand generation, and operational monitoring. 
