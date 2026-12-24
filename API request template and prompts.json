@@ -1,0 +1,28 @@
+API request template and prompts
+
+{
+  "query": "Summarize patient",
+  "pageSize": 10,
+  "filter": "resource_type:ANY(\"DocumentReference\") AND patient_id:ANY(\"<patient_id>\")",
+  "queryExpansionSpec": {
+    "condition": "AUTO"
+  },
+  "spellCorrectionSpec": {
+    "mode": "AUTO"
+  },
+  "safeSearch": false,
+  "contentSearchSpec": {
+    "summarySpec": {
+      "summaryResultCount": 10,
+      "modelPromptSpec": {
+        "preamble": "<actual prompt>"
+      }
+    }
+  },
+  "naturalLanguageQueryUnderstandingSpec": {
+    "filterExtractionCondition": "ENABLED"
+  },
+  "displaySpec": {
+    "matchHighlightingCondition": "MATCH_HIGHLIGHTING_ENABLED"
+  }
+}
